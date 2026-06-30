@@ -1,0 +1,5 @@
+@keyframes subtle-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+}
+.animate-subtle { animation: subtle-pulse 2s infinite ease-in-out; }
